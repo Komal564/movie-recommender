@@ -27,4 +27,4 @@ Python, Streamlit, Pandas, Scikit-learn, Matplotlib, Seaborn
 TMDB 5000 movie dataset (loaded from a public GitHub CSV)
 
 ## Author
-Komal Kaur (Reg. No. 12621280) LPU
+Komal Kaur 
